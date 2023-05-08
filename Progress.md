@@ -1,4 +1,4 @@
-## 8/05/2023
+## 08/05/2023
 * GitHub Repository and Wiki Set-up
 * Thingy52 sensors have been set-up and are printing accelerometer and gyroscope readings.
   * Thingy52 sensor requires editing of the Thingy52 board.c file to enable the correct pins to enable power to the M9250 Sensor.
