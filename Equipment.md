@@ -4,7 +4,9 @@ List of equipment required:
 * PC (with WiFi connection, python installed, and free USB slot)
 * Following Python Modules:
   * BLAH BLAH
-* Tag.io Web Dashboard
+* Tago.io Web Dashboard
 * A lack of sanity (Provided by Jonty)
 * A hate of zephyr (Provided by Jordan)
 * The willpower to see this project through (Not provided at this stage)
+* Accepting Donations for counselling
+  * BSB: 014527, Acc No.: 414168532, Name: Jordan Lim
