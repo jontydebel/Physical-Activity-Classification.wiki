@@ -1,5 +1,12 @@
 # Project and Scenario Description
 what is the project
+Sitting
+Standing
+Walking - Slow/Normal/Fast
+Jogging/Running
+Jump-Rope
+
+
 # Key Performance Indicators
 atleast 5 Key Performance Indicators - how is the ’success’ of the project measured
 # System Overview
