@@ -6,3 +6,6 @@
 
 TODO: 
 * Combine sensor data with bluetooth and test.
+
+* Thingy52 now works with bluetooth and sensor threads at same time. Sending to be tested.
+## 09/05/2023
