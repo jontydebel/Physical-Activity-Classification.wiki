@@ -8,4 +8,8 @@ TODO:
 * Combine sensor data with bluetooth and test.
 
 * Thingy52 now works with bluetooth and sensor threads at same time. Sending to be tested.
+
 ## 09/05/2023
+* BT tested. Currently can only send a maximum of 3 sensors readings (3 floats) due to default BT message length of 23 Bytes. BT configuration to be a larger size currently in progress.
+* Python data logging code for model training now set-up and working. Currently only tested with 3 of the 6 sensor readings.
+* Created a harness for Thingy52, allowing it to be strapped to leg to receive more consistent readings during physical activity.
