@@ -12,7 +12,7 @@ atleast 5 Key Performance Indicators - how is the ’success’ of the project m
 1. ML Model is able to detect all different classifications with a >80% (4 in 5 readings are correct) accuracy rating.
    * ADDITIONAL DETAIL HERE.
 2. Data is being processed and displayed to the website at a rate of at least 1Hz.
-3. 
+3. Sensor can be well-attached to the test subject and does not have any issues with connection during rigorous activity.
 # System Overview
  (Hardware Architecture - block diagram of system, Top-level flow
 chart of software implementation (mote and PC).
