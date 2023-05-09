@@ -5,5 +5,5 @@ List of equipment required:
 * Following Python Modules:
   * BLAH BLAH
 * Tag.io Web Dashboard
-* A lack of sanity
-* The willpower to see this project through
+* A lack of sanity (Provided by Jonty and Jordan)
+* The willpower to see this project through (Not provided at this stage)
