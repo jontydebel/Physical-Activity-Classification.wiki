@@ -21,7 +21,8 @@ atleast 5 Key Performance Indicators - how is the ’success’ of the project m
 chart of software implementation (mote and PC).
 
 # Sensor Integration
-The Thingy52's MPU9250 Sensor (More specifically, the MPU6050 sub-module) is being used to record the accelerometer and gyroscope data
+The Thingy52's MPU9250 Sensor (More specifically, the MPU6050 sub-module) is being used to record the accelerometer and gyroscope data. These sensors were decided upon as they will have the most correlation to changes in physical state. Sensor data is passed over BT to the dongle, before being processed and the ML model used to predict the state of physical activity. Finally, this state is then pushed to the web dashboard to be displayed for the user.
+
 What sensors are used? What type of data is required? How are
 the sensors integrated?
 # Wireless Network Communication or IoT protocols/Web dashboards
