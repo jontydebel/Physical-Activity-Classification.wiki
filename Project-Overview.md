@@ -10,9 +10,12 @@ Jump-Rope
 # Key Performance Indicators
 atleast 5 Key Performance Indicators - how is the ’success’ of the project measured
 1. ML Model is able to detect all different classifications with a >80% (4 in 5 readings are correct) accuracy rating.
-   * ADDITIONAL DETAIL HERE.
-2. Data is being processed and displayed to the website at a rate of at least 1Hz.
-3. Sensor can be well-attached to the test subject and does not have any issues with connection during rigorous activity.
+   * Model will predict current physical activity to be correct or within the immediate neighbour classifications.
+2. Data and physical state to be displayed on web dashboard
+   * Current physical state to be displayed on web dashboard in close to real time (~2s update time)
+3. Practicality
+   * Device can be securely attached to the body and does not interfere with movement or have any issues with connection during rigorous activity.
+   * Device should be easy to attach and use, requiring just powering-on to work.
 # System Overview
  (Hardware Architecture - block diagram of system, Top-level flow
 chart of software implementation (mote and PC).
