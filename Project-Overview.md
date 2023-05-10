@@ -16,7 +16,7 @@ atleast 5 Key Performance Indicators - how is the ’success’ of the project m
 3. Practicality
    * Device can be securely attached to the body and does not interfere with movement or have any issues with connection during rigorous activity.
    * Device should be easy to attach and use, requiring just powering-on to work.
-   * Web-dashboard should be simple, with all key information clearly displayed.
+   * Web-dashboard should be simple and practical, with all key information clearly displayed.
 # System Overview
  (Hardware Architecture - block diagram of system, Top-level flow
 chart of software implementation (mote and PC).
