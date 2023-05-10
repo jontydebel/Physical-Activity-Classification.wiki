@@ -10,5 +10,5 @@ include a paragraph justifying the team member’s involvement (written by respe
 4. Data-collection for our training model - I am the test subject 💯 
 ## Jordan Lim
 1. Creating PC based python code - including the serial scrapping and communications to web dashboard, as well as the data logging for our data collection.
-2. Designing and implementing web dashboard, 
+2. Designing and implementing web dashboard.
 3. Running analysis on, and testing, multiple ML algorithms, to design the best-fit model for our project.
