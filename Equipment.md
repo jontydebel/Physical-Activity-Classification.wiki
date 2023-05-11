@@ -1,5 +1,5 @@
 List of equipment required:
-* Thingy52 Board
+* Thingy:52
 * nRF52840 USB Dongle
 * PC (with WiFi connection, python installed, and free USB slot)
 * Following Python Modules:
