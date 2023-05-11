@@ -43,11 +43,12 @@ What is the
 network topology or IoT protocols used? What protocols are used and how? What is
 sort of data rate is required? Should also include a message protocol diagram.
 # Algorithms schemes used
-For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. These will be both the mean and standard deviation of the resulting vector created by the X,Y,Z axis from both accelerometer and gyroscope readings. Ultimately this means there will be 4 inputs:
-  * Accelerometer Standard Deviation
-  * Accelerometer Mean
-  * Gyroscope Standard Deviation
-  * Gyroscope Mean
+For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. These will be both the mean and standard deviation of the resulting vector created by the X,Y,Z axis from both accelerometer and gyroscope readings. Ultimately this means there will be 12 inputs:
+
+  * Accelerometer X,Y,Z Standard Deviation
+  * Accelerometer X,Y,Z Mean
+  * Gyroscope X,Y,Z Standard Deviation
+  * Gyroscope X,Y,Z Mean
 
 We have tested the following ML algorithms using preliminary data to classify the different movement types and achieved the following levels of accuracy for a 2-second window:
   * K-Nearest-Neighbour Classifier
