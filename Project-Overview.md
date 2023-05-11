@@ -13,10 +13,15 @@ atleast 5 Key Performance Indicators - how is the ’success’ of the project m
    * Model will predict current physical activity to be correct or within the immediate neighbour classifications. (i.e. Fast-walking being neighbour of Jogging)
 2. Data and physical state to be displayed on web dashboard
    * Current physical state to be displayed on web dashboard in close to real time (~2s update time)
-3. Practicality
-   * Device can be securely attached to the body and does not interfere with movement or have any issues with connection during rigorous activity.
-   * Device should be easy to attach and use, requiring just powering-on to work.
    * Web-dashboard should be simple and practical, with all key information clearly displayed.
+3. Physical mounting
+   * Device can be securely attached to the body and does not interfere with movement or have any issues with connection during rigorous activity.
+4. Seamless starting
+   * Thingy52 should begin to work as soon as it is switched on.
+   * nRF52840 Dongle should begin to work as soon as it is plugged in and the python script is running.
+5. Static model
+   * ML Model in Python Script should be able to run without needing to be retrained every run instance.
+
 # System Overview
  (Hardware Architecture - block diagram of system, Top-level flow
 chart of software implementation (mote and PC).
