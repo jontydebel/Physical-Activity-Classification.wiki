@@ -39,10 +39,11 @@ What is the
 network topology or IoT protocols used? What protocols are used and how? What is
 sort of data rate is required? Should also include a message protocol diagram.
 # Algorithms schemes used
-We tested the following ML algorithms to classify the different movement types and achieved the following levels of accuracy for a 2-second window:
+We tested the following ML algorithms using prelimnary data to classify the different movement types and achieved the following levels of accuracy for a 2-second window:
   * K-Nearest-Neighbour Classifier - 91%
   * Support Vector Machine (SVM) - 80%
   * Convolutional Neural Network - 79%
   * Naive Bayes - 63%
 
-In addition, we varied the length of the sliding window, attempting to minimise latency and maximise accuracy, settling on 1.5 seconds as the most optimal window length.
+In addition, we varied the length of the sliding window, attempting to minimise latency and maximise accuracy, settling on 1.5 seconds as the most optimal window length. 
+Note that this training is relatively inextensive compared to future data collections, and as such only serves as an approximate representation of each model in this use case.
