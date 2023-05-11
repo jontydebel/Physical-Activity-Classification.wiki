@@ -31,7 +31,7 @@ chart of software implementation (mote and PC).
 
 
 # Sensor Integration
-The Thingy52's MPU9250 Sensor (More specifically, the MPU6050 sub-module) is being used to record the 3-axis accelerometer and gyroscope data. These sensors were decided upon as they will have the most correlation to changes in physical state. Sensor data is passed over BT to the dongle, before being processed. The processed sensor data will be the average value and standard deviation of all 3 axis for both the accelerometer and gyroscope. This average and standard deviation will be calculated using a sliding window of 2 seconds, allowing the data to be representative of your current state of movement. This processed data will be input into the ML model to predict the state of physical activity. Finally, this state is then pushed to the web dashboard to be displayed for the user.
+The Thingy52's MPU9250 Sensor (More specifically, the MPU6050 sub-module) is being used to record the 3-axis accelerometer and gyroscope data. These sensors were decided upon as they will have the most correlation to changes in physical state. Sensor data is passed over BT to the dongle, before being processed. The processed sensor data will be the average value and standard deviation of all 3 axis for both the accelerometer and gyroscope. This average and standard deviation will be calculated using a sliding window of 2 seconds, allowing the data to be representative of your current state of movement. This processed data will be input into the ML model to predict the state of physical activity. Finally, this state and accompanying data is then pushed to the web dashboard to be displayed for the user.
 
 What sensors are used? What type of data is required? How are
 the sensors integrated?
