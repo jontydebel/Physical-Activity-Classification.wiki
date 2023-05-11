@@ -8,7 +8,6 @@ Jump-Rope
 
 
 # Key Performance Indicators
-atleast 5 Key Performance Indicators - how is the ’success’ of the project measured
 1. ML Model is able to detect all different (REPLACE DIFFERENT W/ NUMBER OF CLASSIFICATIONS) classifications with a >85% (17 in 20 readings are correct) accuracy rating.
    * Model will predict current physical activity to be correct or within the immediate neighbour classifications. (i.e. Fast-walking being neighbour of Jogging)
 2. Data and physical state to be displayed on web dashboard
