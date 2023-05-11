@@ -49,7 +49,7 @@ Web dashboard communication is implemented using the RESTful API. The python cod
 For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. A vector will be created from the X,Y,Z readings from both accelerometer and gyroscope readings will then have their mean and standard deviation calculated. Ultimately this means there will be 4 inputs:
 
   * Accelerometer Vector Standard Deviation
-  * Accelerometer Vector  Mean
+  * Accelerometer Vector Mean
   * Gyroscope Vector Standard Deviation
   * Gyroscope Vector Mean
 
