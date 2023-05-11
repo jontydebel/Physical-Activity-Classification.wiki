@@ -26,6 +26,7 @@ Jump-Rope
 # System Overview
  (Hardware Architecture - block diagram of system, Top-level flow
 chart of software implementation (mote and PC).
+![systemarchitecture(https://github.com/jontydebel/Yggdrasil-Blue/blob/main/System%20Block%20Diagram.png?raw=true)
 ![blockdiagram](https://github.com/jontydebel/Yggdrasil-Blue/blob/main/csse4011_project.png?raw=true)
 
 
