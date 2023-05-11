@@ -46,12 +46,12 @@ This project uses a Bluetooth connection to pass sensor information from the Thi
 Web dashboard communication is implemented using the RESTful API. The python code will receive the sensor readings from the nRF52840 and, once the data has been processed and applied to the ML model, the python code will then convert the physical state into an applicable JSON format, before sending it via a HTTP POST request to the web dashboard being used (Tago.io).
 
 # Algorithms schemes used
-For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. A vector will be created from the X,Y,Z readings from both accelerometer and gyroscope readings will then have their mean and standard deviation calulated. Ultimately this means there will be 12 inputs:
+For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. A vector will be created from the X,Y,Z readings from both accelerometer and gyroscope readings will then have their mean and standard deviation calculated. Ultimately this means there will be 4 inputs:
 
-  * Accelerometer X,Y,Z Standard Deviation
-  * Accelerometer X,Y,Z Mean
-  * Gyroscope X,Y,Z Standard Deviation
-  * Gyroscope X,Y,Z Mean
+  * Accelerometer Vector Standard Deviation
+  * Accelerometer Vector  Mean
+  * Gyroscope Vector Standard Deviation
+  * Gyroscope Vector Mean
 
 Using preliminary data, we have tested the following ML algorithms to classify the different movement types and have narrowed our ML algorithm selection to following 4 models, as these showed the best results from preliminary testing.
   * K-Nearest-Neighbour Classifier
