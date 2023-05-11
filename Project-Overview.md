@@ -1,5 +1,5 @@
 # Project Description
-The aim of this project is to develop a Machine Learning (ML) Model that is able classify a persons current physical state. The data being used for this ML model will be provided by a Thingy:52 that will strapped to the person's body. This Thingy:52 will retrieve values of two sensors, an accelerometer and gyroscope, that will be used to predict the physical state of the person. There is 8 categories that will be considered in this model:
+The aim of this project is to develop a Machine Learning (ML) Model that is able classify a persons current physical state. The data being used for this ML model will be provided by a Thingy:52 that will strapped to the person's body. This Thingy:52 will retrieve values of two sensors, an accelerometer and gyroscope, that will be used to predict the physical state of the person. There are 8 categories that will be considered in this model:
 1. Sitting
 2. Standing
 3. Walking - Slow
