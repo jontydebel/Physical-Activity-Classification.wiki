@@ -5,7 +5,16 @@ Standing
 Walking - Slow/Normal/Fast
 Jogging/Running
 Jump-Rope
-
+The aim of this project is to develop a Machine Learning (ML) Model that is able classify a persons current physical state. The data being used for this ML model will be provided by a Thingy:52 that will strapped to the person's body. This Thingy:52 will retrieve values of two sensors, an accelerometer and gyroscope, that will be used to predict the physical state of the person. There is 8 categories that will be considered in this model:
+1. Sitting
+2. Standing
+3. Walking - Slow
+4. Walking - Normal
+5. Walking - Fast
+6. Jogging
+7. Running
+8. Jump-rope (Consistent jumping over at least a 2s window)
+By the end of this project, it is hoped that all 8 of these physical states will be able to be predicted with an accuracy of greater than 85%. Multiple different models will be trained and tested during this project to ensure the most accurate classification is able to be achieved.
 
 # Key Performance Indicators
 1. ML Model is able to detect all different classifications with a >85% (17 in 20 readings are correct) accuracy rating.
