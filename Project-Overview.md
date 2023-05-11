@@ -45,11 +45,11 @@ For each ML model tested, the provided inputs will be computed as aggregated val
   * Gyroscope Standard Deviation
   * Gyroscope Mean
 
-We tested the following ML algorithms using preliminary data to classify the different movement types and achieved the following levels of accuracy for a 2-second window:
-  * K-Nearest-Neighbour Classifier - 91%
-  * Support Vector Machine (SVM) - 80%
-  * Convolutional Neural Network - 79%
-  * Naive Bayes - 63%
+We have tested the following ML algorithms using preliminary data to classify the different movement types and achieved the following levels of accuracy for a 2-second window:
+  * K-Nearest-Neighbour Classifier
+  * Support Vector Machine (SVM)
+  * Convolutional Neural Network
+  * Naive Bayes
 
-In addition, we varied the length of the sliding window, attempting to minimise latency and maximise accuracy, settling on 1.5 seconds as the most optimal window length. 
+In addition, we intend on varying the length of the sliding window between 1-4 sec in an attempt to find an optimal balance between latency and accuracy.
 Note that this training is relatively inextensive compared to future data collections, and as such only serves as an approximate representation of each model in this use case.
