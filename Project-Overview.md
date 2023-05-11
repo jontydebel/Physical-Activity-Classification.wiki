@@ -35,6 +35,10 @@ The Thingy52's MPU9250 Sensor (More specifically, the MPU6050 sub-module) is bei
 What sensors are used? What type of data is required? How are
 the sensors integrated?
 # Wireless Network Communication or IoT protocols/Web dashboards
+## Bluetooth
+This project uses a Bluetooth connection to pass sensor information from the Thingy:52 to the nRF52840. The network initialises the nRF52840 as the central role and the Thingy:52 as a peripheral. The Thingy:52 performs connectable advertising for the nRF52840 to connect. Once the nRF52840 connects, an MTU exchange occurs to change the maximum MTU length from its default of 23 to a value of 65, allowing all 6 sensor readings (3-axis accelerometer and gyroscope) to be transmitted in one transmission. Following this, the Thingy:52 repeatedly sends the sensor readings to the nRF52840 to be processed. The transmissions sent from the Thingy:52 will be sent at a rate of ~20Hz to allow for approximately 40 samples for each 2-second window that is being analysed.
+
+## WHAT PROTOCOL DO WE USE FOR WEB DASHBOARD
 What is the
 network topology or IoT protocols used? What protocols are used and how? What is
 sort of data rate is required? Should also include a message protocol diagram.
