@@ -45,7 +45,7 @@ For each ML model tested, the provided inputs will be computed as aggregated val
   * Gyroscope Standard Deviation
   * Gyroscope Mean
 
-We tested the following ML algorithms using prelimnary data to classify the different movement types and achieved the following levels of accuracy for a 2-second window:
+We tested the following ML algorithms using preliminary data to classify the different movement types and achieved the following levels of accuracy for a 2-second window:
   * K-Nearest-Neighbour Classifier - 91%
   * Support Vector Machine (SVM) - 80%
   * Convolutional Neural Network - 79%
