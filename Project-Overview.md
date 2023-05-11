@@ -25,7 +25,7 @@ By the end of this project, it is hoped that all 8 of these physical states will
    * Bluetooth connection between Thingy:52 and nRF52840 should re-connect seamlessly and allow for powering cycling of either device.
 5. Static and reliable ML model
    * ML Model in Python Script should be static and able to run without needing to be retrained every run instance.
-   * ML Model should be applicable to any person who has the device attached (modular model), with a high accuracy (>85%) for all cases.
+   * ML Model should be trained to be applicable to any person who has the device attached (flexible model), with the same high accuracy (>85%) for all cases.
 
 # System Overview
 ![systemarchitecture](https://github.com/jontydebel/Yggdrasil-Blue/blob/main/System%20Block%20Diagram.png?raw=true)
