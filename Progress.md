@@ -16,5 +16,6 @@ TODO:
 
 ## 10/05/2023
 * Added mtu exchange protocol to increase the max MTU size from 23 to 65. Expanded the BT message struct to include the gyroscope data as well. Sending has been tested and now transmits both sensor readings to dongle at a rate of ~20Hz
+* Collect preliminary training data. Tested training data on various ML models
 ## 11/05/2023
 * Diagrams for wiki created. All empty wiki content filled out.
