@@ -15,7 +15,7 @@ Jump-Rope
    * Web-dashboard should be simple and practical, with all key information clearly displayed.
 3. Physical mounting
    * Device can be securely attached to the body and does not interfere with movement or have any issues with connection during rigorous activity.
-4. Seamless starting
+4. Seamless **starting**
    * Thingy:52 should begin to work as soon as it is switched on.
    * nRF52840 Dongle should begin to work as soon as it is plugged in and the python script is running.
    * Bluetooth connection between Thingy:52 and nRF52840 should re-connect seamlessly and allow for powering cycling of either device.
