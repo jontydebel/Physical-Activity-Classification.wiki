@@ -21,7 +21,7 @@ Jump-Rope
    * Bluetooth connection between Thingy:52 and nRF52840 should re-connect seamlessly and allow for powering cycling of either device.
 5. Static and ... ML model
    * ML Model in Python Script should be static and able to run without needing to be retrained every run instance.
-   * ML Model should be applicable to any person who has the device attached, with a high accuracy (>85%) for all cases.
+   * ML Model should be applicable to any person who has the device attached (modular model), with a high accuracy (>85%) for all cases.
 
 # System Overview
  (Hardware Architecture - block diagram of system, Top-level flow
