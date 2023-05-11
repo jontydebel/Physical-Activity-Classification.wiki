@@ -1,5 +1,5 @@
 # Team Photos
-
+Team photo to be taken with the device set-up on 12/05/2023
 # Team Members
 ## Jonty Debel (45324994)
 1. Setting up Thingy52 sensors
