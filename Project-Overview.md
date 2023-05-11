@@ -45,7 +45,7 @@ What is the
 network topology or IoT protocols used? What protocols are used and how? What is
 sort of data rate is required? Should also include a message protocol diagram.
 # Algorithms schemes used
-For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. These will be both the mean and standard deviation of the resulting vector created by the X,Y,Z axis from both accelerometer and gyroscope readings. Ultimately this means there will be 12 inputs:
+For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. A vector will be created from the X,Y,Z readings from both accelerometer and gyroscope readings will then have their mean and standard deviation calulated. Ultimately this means there will be 12 inputs:
 
   * Accelerometer X,Y,Z Standard Deviation
   * Accelerometer X,Y,Z Mean
