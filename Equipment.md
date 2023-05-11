@@ -12,6 +12,6 @@ List of equipment required:
 * Thingy52 Mounting Strap
 
 
+
 * Accepting Donations for counselling
   * BSB: 014527, Acc No.: 414168532, Name: Jordan Lim
-![](https://e7.pngegg.com/pngimages/820/424/png-clipart-pepe-the-frog-4chan-pol-board-sad-pepe-face-leaf.png)
