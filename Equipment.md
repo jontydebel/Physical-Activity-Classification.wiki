@@ -3,7 +3,11 @@ List of equipment required:
 * NRF usb Dongle (USE PROPER NAME FOR THESE BOARDS)
 * PC (with WiFi connection, python installed, and free USB slot)
 * Following Python Modules:
-  * BLAH BLAH
+  * scikit-learn
+  * pandas
+  * NumPy
+  * requests
+  * PySerial
 * Tago.io Web Dashboard
 * A lack of sanity (Provided by Jonty)
 * A hate of zephyr (Provided by Jordan)
