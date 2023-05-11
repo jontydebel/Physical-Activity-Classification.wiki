@@ -8,6 +8,7 @@ The aim of this project is to develop a Machine Learning (ML) Model that is able
 6. Jogging
 7. Running
 8. Jump-rope (Consistent jumping over at least a 2s window)
+
 By the end of this project, it is hoped that all 8 of these physical states will be able to be predicted with an accuracy of greater than 85%. Multiple different models will be trained and tested during this project to ensure the most accurate classification is able to be achieved.
 
 # Key Performance Indicators
