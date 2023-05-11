@@ -10,7 +10,7 @@ Jump-Rope
 # Key Performance Indicators
 1. ML Model is able to detect all different classifications with a >85% (17 in 20 readings are correct) accuracy rating.
    * Model will predict current physical activity to be correct or within the immediate neighbour classifications. (i.e. Fast-walking being neighbour of Jogging)
-2. Data and physical state to be displayed on web dashboard
+2. Data and physical state to be displayed on web dashboard in close-to-real time
    * Current physical state to be displayed on web dashboard in close to real time (~2s update time)
    * Web-dashboard should be simple and practical, with all key information clearly displayed.
 3. Physical mounting
@@ -19,7 +19,7 @@ Jump-Rope
    * Thingy:52 should begin to work as soon as it is switched on.
    * nRF52840 Dongle should begin to work as soon as it is plugged in and the python script is running.
    * Bluetooth connection between Thingy:52 and nRF52840 should re-connect seamlessly and allow for powering cycling of either device.
-5. Static and ... ML model
+5. Static and reliable ML model
    * ML Model in Python Script should be static and able to run without needing to be retrained every run instance.
    * ML Model should be applicable to any person who has the device attached (modular model), with a high accuracy (>85%) for all cases.
 
