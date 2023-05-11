@@ -24,8 +24,6 @@ Jump-Rope
    * ML Model should be applicable to any person who has the device attached (modular model), with a high accuracy (>85%) for all cases.
 
 # System Overview
- (Hardware Architecture - block diagram of system, Top-level flow
-chart of software implementation (mote and PC).
 ![systemarchitecture](https://github.com/jontydebel/Yggdrasil-Blue/blob/main/System%20Block%20Diagram.png?raw=true)
 ![blockdiagram](https://github.com/jontydebel/Yggdrasil-Blue/blob/main/csse4011_project.png?raw=true)
 
@@ -36,15 +34,13 @@ The Thingy52's MPU9250 Sensor (More specifically, the MPU6050 sub-module) is bei
 What sensors are used? What type of data is required? How are
 the sensors integrated?
 # Wireless Network Communication or IoT protocols/Web dashboards
-
+![Message Protocol](https://github.com/jontydebel/Yggdrasil-Blue/blob/main/Message%20Protocol%20Sequence.png)
 ## Bluetooth Communications
 This project uses a Bluetooth connection to pass sensor information from the Thingy:52 to the nRF52840. The network initialises the nRF52840 as the central role and the Thingy:52 as a peripheral. The Thingy:52 performs connectable advertising for the nRF52840 to connect. Once the nRF52840 connects, an MTU exchange occurs to change the maximum MTU length from its default of 23 to a value of 65, allowing all 6 sensor readings (3-axis accelerometer and gyroscope) to be transmitted in one transmission. Following this, the Thingy:52 repeatedly sends the sensor readings to the nRF52840 to be processed. The data rate of the transmissions sent from the Thingy:52 will be at a rate of ~20Hz to allow for approximately 40 samples for each 2-second window that is being analysed.
 
 ## Tago.io Web Dashboard - RESTful API
 Web dashboard communication is implemented using the RESTful API. The python code will receive the sensor readings from the nRF52840 and, once the data has been processed and applied to the ML model, the python code will then convert the physical state into an applicable JSON format, before sending it via a HTTP POST request to the web dashboard being used (Tago.io).
-What is the
-network topology or IoT protocols used? What protocols are used and how? What is
-sort of data rate is required? Should also include a message protocol diagram.
+
 # Algorithms schemes used
 For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. A vector will be created from the X,Y,Z readings from both accelerometer and gyroscope readings will then have their mean and standard deviation calulated. Ultimately this means there will be 12 inputs:
 
