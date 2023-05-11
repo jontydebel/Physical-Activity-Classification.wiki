@@ -9,6 +9,7 @@ List of equipment required:
   * requests
   * PySerial
 * Tago.io Web Dashboard
+* Thingy52 Mounting Strap
 * A lack of sanity (Provided by Jonty)
 * A hate of zephyr (Provided by Jordan)
 * The willpower to see this project through (Not provided at this stage)
