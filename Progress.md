@@ -19,3 +19,7 @@ TODO:
 * Collect preliminary training data. Tested training data on various ML models
 ## 11/05/2023
 * Diagrams for wiki created. All empty wiki content filled out.
+## 12/05/2023
+* Training data collected
+## 14/05/2023
+* Multiple models tested. Received accuracy ranging from ~70-90%. Currently knn is most accurate model.
