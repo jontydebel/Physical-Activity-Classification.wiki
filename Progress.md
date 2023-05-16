@@ -22,4 +22,5 @@ TODO:
 ## 12/05/2023
 * Training data collected
 ## 14/05/2023
-* Multiple models tested. Received accuracy ranging from ~70-90%. Currently knn is most accurate model.
+* Implemented data ingestion and aggregation for mean and standard deviation. 
+* Tested multiple classification algorithms, currently knn is most accurate model at 98% accuracy with initial batch testing.
