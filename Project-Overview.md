@@ -45,6 +45,11 @@ This project uses a Bluetooth connection to pass sensor information from the Thi
 ## Tago.io Web Dashboard - RESTful API
 Web dashboard communication is implemented using the RESTful API. The python code will receive the sensor readings from the nRF52840 and, once the data has been processed and applied to the ML model, the python code will then convert the physical state into an applicable JSON format, before sending it via a HTTP POST request to the web dashboard being used (Tago.io). Tago.io stores incoming data into data 'buckets', which store historical values of a given variable and automatically assign each a timestamp watermark upon arrival. This allows us to view historical data within any interval of our choosing. For the physical activity state this will only need to be the most recent value, but we may choose to display multiple points of previous accelerometer/gyro data.
 
+Worker threads will be spawned every time a new POST request needs to be sent to the dashboard. This is to minimise interruption on the main thread, as even a short pause can be detrimental with a ~30 Hz sampling rate.
+
+> "They were bred for slavery and died with their purpose fulfilled."
+- The Restful Threadism Manifesto by Jordan Lim
+
 # Algorithms schemes used
 For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. A vector will be created from the X,Y,Z readings from both accelerometer and gyroscope readings will then have their mean and standard deviation calculated. Ultimately this means there will be 4 inputs:
 
