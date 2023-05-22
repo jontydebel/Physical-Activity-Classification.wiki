@@ -47,8 +47,8 @@ Web dashboard communication is implemented using the RESTful API. The python cod
 
 Worker threads will be spawned every time a new POST request needs to be sent to the dashboard. This is to minimise interruption on the main thread, as even a short pause can be detrimental with a ~30 Hz sampling rate.
 
-> "They were bred for slavery and died with their purpose fulfilled."
-- The Restful Threadism Manifesto by Jordan Lim
+> **"They were bred for slavery and died with their purpose fulfilled."**
+_-The Restful Threadism Manifesto by Jordan Lim_
 
 # Algorithms schemes used
 For each ML model tested, the provided inputs will be computed as aggregated values from the data within the sliding window. A vector will be created from the X,Y,Z readings from both accelerometer and gyroscope readings will then have their mean and standard deviation calculated. Ultimately this means there will be 4 inputs:
