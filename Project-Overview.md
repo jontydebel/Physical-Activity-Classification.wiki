@@ -48,6 +48,7 @@ Web dashboard communication is implemented using the RESTful API. The python cod
 Worker threads will be spawned every time a new POST request needs to be sent to the dashboard. This is to minimise interruption on the main thread, as even a short pause can be detrimental with a ~30 Hz sampling rate.
 
 > **"They were bred for slavery and died with their purpose fulfilled."**
+
 _-The Restful Threadism Manifesto by Jordan Lim_
 
 # Algorithms schemes used
