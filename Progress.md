@@ -24,3 +24,7 @@ TODO:
 ## 16/05/2023
 * Implemented data ingestion and aggregation for mean and standard deviation within sliding window of 60 samples (approx. 2 sec)
 * Tested multiple classification algorithms, currently KNN model is the most accurate at 98% accuracy with initial batch testing.
+## 23/05/2023
+* Implemented live movement prediction with ~1 second latency
+* Added Z-axis for sit/stand differentiation for the ML model
+* Created Tago.io dashboard and implemented RESTful API commmunication from Python Script
