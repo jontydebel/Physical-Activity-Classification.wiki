@@ -1,3 +1,5 @@
+# Project Configurability
+# Deployment Instructions
 To successfully deploy this project, the following instructions must be adhered to for each device.
 
 ## Thingy:52
