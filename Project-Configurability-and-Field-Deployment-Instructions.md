@@ -2,8 +2,8 @@
 Outline of steps taken to ensure that the project firmware and hardware can be (re) configured for additional features.
 To ensure that the projects firmware and hardware can be configured for additional features the following measures have been taken:
 * To add additional classifications to the model, both data-logging and ML model training code has been supplied. 
-* * Simply run the logger to retrieve the training data for the additional classifications, before adding your classification to the ML model training code. Then run the aforementioned training code to create a new model.
-* * The training code will also print out a k-value accuracy test (using a range of k-values) to allow for fine-tuning of accuracy for the new model.
+  * Simply run the logger to retrieve the training data for the additional classifications, before adding your classification to the ML model training code. Then run the aforementioned training code to create a new model.
+  * The training code will also print out a k-value accuracy test (using a range of k-values) to allow for fine-tuning of accuracy for the new model.
 * Thingy:52 and nRF bluetooth is set-up as a mesh network, allowing for additional sensors to be attached. NOTE: This will require the aforementioned re-training of the data to accommodate for the additional sensor values.
 
 # Deployment Instructions
