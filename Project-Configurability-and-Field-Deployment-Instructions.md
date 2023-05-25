@@ -27,14 +27,16 @@ To successfully deploy this project, the following instructions must be adhered 
 ## PC
 _Note: This method assumes that no retraining of the ML model is required._
 1. In your chosen environment, ensure that you have a Python interpreter installed with the following packages using a package manager of your choice (e.g. pip):
-  * scikit-learn
-  * pandas
-  * NumPy
-  * pyserial
-  * requests
-  * strip_ansi
-  * json
-  * pickle
+
+   * scikit-learn
+   * pandas
+   * NumPy
+   * pyserial
+   * requests
+   * strip_ansi
+   * json
+   * pickle
+
 2. Navigate to the `dv` folder in the repository.
 3. Run the python script named `tago_comms.py` ensure this is run in-place, as the script has dependencies located in its current directories.
 4. Ensure that the now flashed nRF dongle is plugged in to the PC and the Thingy:52 is switched on. The running python script should start indicating in the terminal that data is being received and processed.
