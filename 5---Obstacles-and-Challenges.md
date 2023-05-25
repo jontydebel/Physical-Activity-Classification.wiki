@@ -7,5 +7,7 @@ Additionally, our plan to only use the resultant magnitude of accelerometer valu
 
 # Configuring Accelerometer/Gyroscope
 A large issue found with configuring the sensors used on the Thingy:52 is that the Zephyr Thingy:52 library did not contain any configuration for the MPU9250 module, which contains the accelerometer and gyroscope sensors. 
+
 Power to this sensor was disabled by default, this meant that changes had to be made to the board.c file to first enable power towards the sensor, and additional modifications had to be made to the power-up cycle. This included changing the default pin define from 10 (which was incorrect) to 8, as well as adding a longer wait, as the MPU9250 required more than the default 1ms to set its ID to the correct label; the same as its predecessor the MPU6050, which zephyr was configured for. 
+
 After these changes were made, an overlay file also had to be created to allow for the MPU9250 to be recognized by Zephyr, an issue which was present due to the Zephyr Thingy:52 libraries also not containing any reference at all to the MPU9250. Once these changes were made to the board.c file, and the overlay file was added, the sensors were then able to 
