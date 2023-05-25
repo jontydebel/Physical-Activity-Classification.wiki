@@ -1,4 +1,4 @@
-# Team Photos
+# Team Photo
 ![Photo of Jordan 'Ganggang' Lim and Jonty 'Scoop' Debel](https://github.com/jontydebel/Yggdrasil-Blue/blob/main/TeamPhoto.jpg)
 # Team Members
 ## Jonty Debel (45324994)
