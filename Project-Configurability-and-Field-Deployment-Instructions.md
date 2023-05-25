@@ -34,7 +34,7 @@ To successfully deploy this project, the following instructions must be adhered 
 5. Plug into PC that is running the python script.
 
 ## PC
-_Note: This method assumes that no retraining of the ML model is required._
+_Note: This method assumes that no retraining of the ML model is required. If required, refer to the _configurability_ section above_
 1. In your chosen environment, ensure that you have a Python interpreter installed with the following packages using a package manager of your choice (e.g. pip):
 
    * scikit-learn
