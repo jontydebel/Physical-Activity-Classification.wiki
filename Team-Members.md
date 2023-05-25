@@ -6,7 +6,7 @@ Team photo to be taken with the device set-up on 12/05/2023
 2. Setting up BT network between Thingy52 and nrf dongle.
 3. Creating and implementing messaging protocol between Thingy52 and nrf dongle.
 4. Data-collection for our training model - I am the test subject 💯 
-## Jordan Lim
+## Jordan Lim (45881639)
 1. Creating PC based python code - including the serial scrapping and communications to web dashboard, as well as the data logging for our data collection.
 2. Designing and implementing web dashboard.
 3. Running analysis on, and testing, multiple ML algorithms, to design the best-fit model for our project.
