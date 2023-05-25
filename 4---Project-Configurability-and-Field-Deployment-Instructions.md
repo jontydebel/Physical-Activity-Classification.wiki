@@ -16,6 +16,7 @@ To ensure that the projects firmware and hardware can be configured for addition
 
 # Deployment Instructions and Video
 [Video of Field Deployment](https://www.youtube.com/watch?v=_bnCCL6Dhuk)
+
 To successfully deploy this project, the following instructions must be adhered to for each device.
 
 ## Thingy:52
