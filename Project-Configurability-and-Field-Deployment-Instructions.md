@@ -26,7 +26,7 @@ To successfully deploy this project, the following instructions must be adhered 
 5. Securely strap device to your leg.
 6. Power-on Thingy:52 when rest of devices are ready for use.
 
-## nRF FULL NAME
+## nRF52840 Dongle
 1. In your linux environment, install the nrfutil software with the command `pip3 install nrfutil`.
 2. Run the command `sudo usermod -a -G dialout $USER`. This is to ensure that the TTY permissions necessary to load the binary using `nrfutil` are assigned to the current user.
 3. Navigate to the 'bsu' folder in the repository and run `west build -p always` followed by `./make`. The `./make` command executes a pre-written script that build the binary through nrfutil and flashes it to the dongle.
