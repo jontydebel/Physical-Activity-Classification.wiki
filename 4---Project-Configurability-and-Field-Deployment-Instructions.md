@@ -14,7 +14,8 @@ To ensure that the projects firmware and hardware can be configured for addition
    6. Run the `data_training.py` script. This should create a KNN model serialised to a file called `Model_KNN.obj`.
    7. Any future runs of `tago_comms.py` will now use this new `Mode_KNN.obj` file as the classification model.
 
-# Deployment Instructions
+# Deployment Instructions and Video
+[Video of Field Deployment](https://www.youtube.com/watch?v=_bnCCL6Dhuk)
 To successfully deploy this project, the following instructions must be adhered to for each device.
 
 ## Thingy:52
