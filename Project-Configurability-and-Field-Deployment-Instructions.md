@@ -5,6 +5,14 @@ To ensure that the projects firmware and hardware can be configured for addition
   * Simply run the logger to retrieve the training data for the additional classifications, before adding your classification to the ML model training code. Then run the aforementioned training code to create a new model.
   * The training code will also print out a k-value accuracy test (using a range of k-values) to allow for fine-tuning of accuracy for the new model.
 * Thingy:52 and nRF bluetooth is set-up as a mesh network, allowing for additional sensors to be attached. NOTE: This will require the aforementioned re-training of the data to accommodate for the additional sensor values.
+* The data formatting and training process is in a factory-line like structure. This is to streamline the model retraining process in the event that a different sensor or mounted device needs to be used. The steps are as follows:
+   1. With the nRF dongle already programmed to send colon delimited values over serial, plug the dongle in to the machine.
+   2. Navigate to the `dv` folder in the repository.
+   3. Open the `0_data_logger.py` script and change your destination filename to be of the naming scheme `[movement]_[subtype]_[trialnumber].csv`, for example `running_1.csv` or `walking_slow_3.csv`. Run the script.
+   4. Ensure the `data` folder is populated with your raw movement data.
+   5. Run the `1_clean_consolidate.py` script. This script combines, vectorises, aggregates and transforms all raw data into the file `_PROCESSED.csv`.
+   6. Run the `data_training.py` script. This should create a KNN model serialised to a file called `Model_KNN.obj`.
+   7. Any future runs of `tago_comms.py` will now use this new `Mode_KNN.obj` file as the classification model.
 
 # Deployment Instructions
 To successfully deploy this project, the following instructions must be adhered to for each device.
