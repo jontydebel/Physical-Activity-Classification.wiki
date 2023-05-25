@@ -19,5 +19,24 @@ To successfully deploy this project, the following instructions must be adhered 
 6. Power-on Thingy:52 when rest of devices are ready for use.
 
 ## nRF FULL NAME
+1. In your linux environment, install the nrfutil software with the command `pip3 install nrfutil`.
+2. Run the command `sudo usermod -a -G dialout $USER`. This is to ensure that the TTY permissions necessary to load the binary using `nrfutil` are assigned to the current user.
+3. Navigate to the 'bsu' folder in the repository and run `west build -p always` followed by `./make`. The `./make` command executes a pre-written script that build the binary through nrfutil and flashes it to the dongle.
+4. Press the bootloader button on the nRF dongle so that the LED is flashing red (fading). The dongle should now be flashed with the required code.
 
 ## PC
+_Note: This method assumes that no retraining of the ML model is required._
+1. In your chosen environment, ensure that you have a Python interpreter installed with the following packages using a package manager of your choice (e.g. pip):
+  * scikit-learn
+  * pandas
+  * NumPy
+  * pyserial
+  * requests
+  * strip_ansi
+  * json
+  * pickle
+2. Navigate to the `dv` folder in the repository.
+3. Run the python script named `tago_comms.py` ensure this is run in-place, as the script has dependencies located in its current directories.
+4. Ensure that the now flashed nRF dongle is plugged in to the PC and the Thingy:52 is switched on. The running python script should start indicating in the terminal that data is being received and processed.
+5. Open the tago.io dashboard with the following link: https://6438d9e4ed48a70009ce2607.tago.run/dashboards/info/646b685e2e95060009633db3?anonymousToken=00000000-6438-d9e4-ed48-a70009ce2607
+6. The current movement state should now be displaying in real-time.
