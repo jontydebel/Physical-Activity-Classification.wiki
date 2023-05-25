@@ -29,3 +29,7 @@ TODO:
 * Added Z-axis for sit/stand differentiation for the ML model
 * Created Tago.io dashboard and implemented RESTful API commmunication from Python Script
 * Tested full set-up with Tago.io dashboard. Works seamlessly with accurate readings (~1-2s update rate on Tago)
+## 24/05/2023
+* Recorded show-case videos
+* Added more information to wiki
+* Took team photo
