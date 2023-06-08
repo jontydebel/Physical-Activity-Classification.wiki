@@ -10,9 +10,3 @@ List of equipment required:
   * PySerial
 * Tago.io Web Dashboard
 * Thingy52 Mounting Strap
-
-
-***
-
-* Accepting Donations for counselling
-  * BSB: 014527, Acc No.: 414168532, Name: Jordan Lim
