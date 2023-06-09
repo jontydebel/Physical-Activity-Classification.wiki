@@ -20,7 +20,7 @@ TODO:
 ## 11/05/2023
 * Diagrams for wiki created. All empty wiki content filled out.
 ## 12/05/2023
-* Training data collected
+* Additional training data collected
 ## 16/05/2023
 * Implemented data ingestion and aggregation for mean and standard deviation within sliding window of 60 samples (approx. 2 sec)
 * Tested multiple classification algorithms, currently KNN model is the most accurate at 98% accuracy with initial batch testing.
