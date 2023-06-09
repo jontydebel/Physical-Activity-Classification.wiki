@@ -4,7 +4,7 @@ To ensure that the projects firmware and hardware can be configured for addition
 * To add additional classifications to the model, both data-logging and ML model training code has been supplied. 
   * Simply run the logger to retrieve the training data for the additional classifications, before adding your classification to the ML model training code. Then run the aforementioned training code to create a new model.
   * The training code will also print out a k-value accuracy test (using a range of k-values) to allow for fine-tuning of accuracy for the new model.
-* Thingy:52 and nRF bluetooth is set-up as a mesh network, allowing for additional sensors to be attached. NOTE: This will require the aforementioned re-training of the data to accommodate for the additional sensor values.
+* Thingy:52 and nRF bluetooth is set-up as a mesh network, allowing for additional sensors to be attached. _NOTE: This will require the aforementioned re-training of the data to accommodate for the additional sensor values._
 * The data formatting and training process is in a factory-line like structure. This is to streamline the model retraining process in the event that a different sensor or mounted device needs to be used. The steps are as follows:
    1. With the nRF dongle already programmed to send colon delimited values over serial, plug the dongle in to the machine.
    2. Navigate to the `dv` folder in the repository.
