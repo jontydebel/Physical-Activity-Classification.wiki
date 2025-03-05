@@ -50,5 +50,5 @@ _Note: This method assumes that no retraining of the ML model is required. If re
 2. Navigate to the `dv` folder in the repository.
 3. Run the python script named `tago_comms.py` ensure this is run in-place, as the script has dependencies located in its current directories.
 4. Ensure that the now flashed nRF dongle is plugged in to the PC and the Thingy:52 is switched on. The running python script should start indicating in the terminal that data is being received and processed.
-5. Open the tago.io dashboard with the following link: https://6438d9e4ed48a70009ce2607.tago.run/dashboards/info/646b685e2e95060009633db3?anonymousToken=00000000-6438-d9e4-ed48-a70009ce2607
+5. Open the tago.io dashboard
 6. The current movement state should now be displaying in real-time.
