@@ -1,1 +1,1 @@
-Welcome to the Yggdrasil-Blue wiki!
+Welcome to the Physical-Activity-Classification wiki! Please refer to the sections on the right for details on the project.
